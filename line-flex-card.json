@@ -3,9 +3,9 @@
   "size": "mega",
   "hero": {
     "type": "image",
-    "url": "https://frankchen0514.github.io/ecard/assets/line-card-header.png",
+    "url": "https://frankchen0514.github.io/ecard/assets/line-card-header.png?v=2",
     "size": "full",
-    "aspectRatio": "1000:326",
+    "aspectRatio": "10:3",
     "aspectMode": "cover",
     "action": {
       "type": "uri",

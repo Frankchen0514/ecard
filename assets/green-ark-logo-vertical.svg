@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" fill="none">
+  <!-- Green Ark A1 Icon centered top -->
+  <g transform="translate(80, 64) scale(4)">
+    <path d="M40 67 C41 53, 45 41, 51 32 C54 34, 57 36, 59 38 C53 45, 50 54, 49 64 Z" fill="#10B981"/>
+    <path d="M55 62 C57 47, 61 34, 68 24 C72 26, 75 29, 77 32 C70 40, 66 49, 64 59 Z" fill="#10B981"/>
+    <path d="M70 58 C73 42, 79 29, 87 19 C99 27, 112 31, 125 32 C122 41, 117 48, 111 52.5 C98 54, 84 56, 70 58 Z" fill="#059669"/>
+    <path d="M88 31 C97 36, 107 39, 117 40" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M84 41 C93 45, 102 47, 111 47" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M20 84 C56 67, 98 56, 144 52 L124 81 C118 82, 112 82, 107 80 L122 63 C89 67, 55 74, 20 84 Z" fill="#0F2544"/>
+    <path d="M14 97 C45 81, 74 83, 102 92 C121 98, 137 94, 148 84 C138 102, 117 108, 93 101 C67 94, 43 92, 14 97 Z" fill="#0EA5E9"/>
+  </g>
+  <!-- Chinese + English stacked typography below -->
+  <text x="400" y="616" text-anchor="middle" fill="#0F2544" font-family="PingFang TC, Noto Sans TC, Helvetica Neue, Arial, sans-serif" font-size="112" font-weight="800" letter-spacing="18">綠舟學院</text>
+  <text x="400" y="694" text-anchor="middle" fill="#059669" font-family="Helvetica Neue, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="8">GREEN ARK ACADEMY</text>
+</svg>
