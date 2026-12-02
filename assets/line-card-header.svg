@@ -17,7 +17,6 @@
   <rect width="800" height="240" fill="url(#bg)"/>
   <rect width="800" height="240" fill="url(#glow1)"/>
   <rect width="800" height="240" fill="url(#glow2)"/>
-  <!-- White rounded badge with refined JaelPro V1-A Stacked Logo -->
   <rect x="44" y="36" width="168" height="168" rx="30" fill="#FFFFFF"/>
   <g transform="translate(55, 50) scale(0.91)">
     <g transform="translate(0, -4)">
@@ -25,11 +24,26 @@
       <path d="M20 84 C56 67, 98 56, 144 52 L124 81 C118 82, 112 82, 107 80 L122 63 C89 67, 55 74, 20 84 Z" fill="#0F2544"/>
       <path d="M14 97 C45 81, 74 83, 102 92 C121 98, 137 94, 148 84 C138 102, 117 108, 93 101 C67 94, 43 92, 14 97 Z" fill="#0EA5E9"/>
     </g>
-    <text x="80" y="132" text-anchor="middle" fill="#0F2544" font-family="PingFang TC, Noto Sans TC, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="3.5">雅億科創</text>
-    <text x="80" y="152" text-anchor="middle" fill="#0F2544" font-family="Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.5">JAEL<tspan fill="#10B981">PRO</tspan></text>
+    <text x="80" y="132" text-anchor="middle" textLength="104" lengthAdjust="spacing" fill="#0F2544" font-family="PingFang TC, Noto Sans TC, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800">雅億科創</text>
+    <g font-family="Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">
+      <text x="31.5" y="152" fill="#0F2544">J</text>
+      <text x="47.7" y="152" fill="#0F2544">A</text>
+      <text x="63.8" y="152" fill="#0F2544">E</text>
+      <text x="80" y="152" fill="#0F2544">L</text>
+      <text x="96.2" y="152" fill="#10B981">P</text>
+      <text x="112.3" y="152" fill="#10B981">R</text>
+      <text x="128.5" y="152" fill="#10B981">O</text>
+    </g>
   </g>
-  <!-- Refined Brand Typography Right -->
-  <text x="248" y="106" fill="#FFFFFF" font-family="PingFang TC, Noto Sans TC, Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="5">雅億科創</text>
-  <text x="250" y="146" fill="#7DD3FC" font-family="Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="5">JAEL<tspan fill="#34D399">PRO</tspan></text>
-  <text x="250" y="182" fill="#CBD5E1" font-family="PingFang TC, Noto Sans TC, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="1.2">AI 落地架構 × ESG 淨零碳管理</text>
+  <text x="248" y="106" textLength="190" lengthAdjust="spacing" fill="#FFFFFF" font-family="PingFang TC, Noto Sans TC, Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="800">雅億科創</text>
+  <g font-family="Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">
+    <text x="255" y="146" fill="#7DD3FC">J</text>
+    <text x="284.3" y="146" fill="#7DD3FC">A</text>
+    <text x="313.7" y="146" fill="#7DD3FC">E</text>
+    <text x="343" y="146" fill="#7DD3FC">L</text>
+    <text x="372.3" y="146" fill="#34D399">P</text>
+    <text x="401.7" y="146" fill="#34D399">R</text>
+    <text x="431" y="146" fill="#34D399">O</text>
+  </g>
+  <text x="248" y="182" fill="#CBD5E1" font-family="PingFang TC, Noto Sans TC, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="1.2">AI 落地架構 × ESG 淨零碳管理</text>
 </svg>
